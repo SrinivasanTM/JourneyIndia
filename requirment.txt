@@ -1,0 +1,10 @@
+pandas 
+numpy 
+scikit-learn
+fastapi
+matplotlib
+openai
+dotenv
+jinja2
+uvicorn
+python-multipart

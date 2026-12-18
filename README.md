@@ -1,4 +1,4 @@
-# JourneyIndia
+# 🇮🇳 Journey India
 ### AI-Powered Indian Tourist Place Recommendation System
 
 ## 📌 Project Overview
